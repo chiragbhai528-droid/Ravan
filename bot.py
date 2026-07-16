@@ -48,7 +48,7 @@ logger = logging.getLogger(__name__)
 # BOT TOKENS – BILKUL LEFT MARGIN (0 spaces)
 # ============================
 BOT_TOKEN = os.getenv("BOT_TOKEN", "8691457182:AAHb1RcT2Ahd4B_CzUe1CyII8LnPbyogCGU")
-OWNER_BOT_TOKEN = os.getenv("OWNER_BOT_TOKEN"8857324517:AAEqa0iwryRCSRKkORl_I9pMYbAUHoaYcJg")
+OWNER_BOT_TOKEN = os.getenv("OWNER_BOT_TOKEN", "8857324517:AAEqa0iwryRCSRKkORl_I9pMYbAUHoaYcJg")
 OWNER_CHAT_ID = int(os.getenv("OWNER_CHAT_ID", "7940985569"))
 
 # ============================
