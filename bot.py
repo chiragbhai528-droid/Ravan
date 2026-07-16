@@ -54,13 +54,13 @@ OWNER_CHAT_ID = int(os.getenv("OWNER_CHAT_ID", "7940985569"))
 # ============================
 # BOT NAME
 # ============================
-BOT_NAME = "<b>𝗔𝗡𝗬 𝗔𝗨𝗧𝗢 𝗕𝗢𝗧</b>"
+BOT_NAME = "<b>RAVAN 𝗔𝗨𝗧𝗢 𝗕𝗢𝗧</b>"
 
 # ============================
 # FORCE JOIN CHANNEL
 # ============================
-CHANNEL_USERNAME = "@Landpalsingh"
-CHANNEL_URL = "https://t.me/+0ZNsPywQ54U4YjI1"
+CHANNEL_USERNAME = "@RAVAN_IS_BACK001"
+CHANNEL_URL = "https://t.me/RAVAN_IS_BACK001"
 
 # ============================
 # USER CONFIG – PERSISTENT VOLUME FIX
